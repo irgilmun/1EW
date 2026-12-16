@@ -1,0 +1,81 @@
+*{
+margin: 0 ;
+padding: 0;
+box-sizing: border-box;
+}
+
+.flexbox{
+ display: flex;
+ margin-top: 100px;
+ margin-left: 350px;
+    }
+
+.green{
+ width: 200px;
+ height: 200px;
+ background-color: green;
+}
+
+.greenyellow{
+width: 200px;
+height: 200px;
+background-color: greenyellow;
+flex-grow: 2;
+    }
+
+.yellow{
+width: 200px;
+height: 200px;
+background-color: yellow;
+flex-shrink: 15;
+}
+
+.orangeyellow{
+width: 200px;
+height: 200px;
+background-color:goldenrod;
+flex-grow: 1;
+}
+
+.orange{
+width: 200px;
+height: 200px;
+background-color: orange;
+}
+
+.orangered{
+width: 200px; 
+height: 200px;
+background-color: orangered;
+}
+.icono{
+text-align: center;
+margin-top: 60px;
+font-size: 50px;
+}
+
+.texto{
+font-size: 20px;
+padding: 20px;
+text-align: center;
+}
+
+ul{
+margin-left: 650px;
+margin-top: 10px;
+}
+
+li{ 
+margin-left: 50px;
+display: inline;
+}
+
+a:link{ color: greenyellow;}
+
+a:visited{
+color: purple;
+}
+
+a:hover{
+ color: red;
+}
