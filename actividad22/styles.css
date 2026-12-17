@@ -1,0 +1,11 @@
+.flexconten{
+width: 90vw;
+height: 100vh;
+border: solid 0.1vw black;
+display: flex;
+}
+
+.nombres{
+    margin: 1vw;
+    padding: 0.5vw;
+    background-color: fuchsia;}
